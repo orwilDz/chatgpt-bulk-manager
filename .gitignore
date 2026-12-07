@@ -1,0 +1,7 @@
+dist/
+*.crx
+*.pem
+*.zip
+.DS_Store
+node_modules/
+test/keys/
